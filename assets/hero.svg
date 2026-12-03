@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="100%" role="img" aria-label="AstroSalik — Salik Riyaz Deep-Space Telemetry Header">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810" />
+      <stop offset="55%" stop-color="#09101d" />
+      <stop offset="100%" stop-color="#060a13" />
+    </linearGradient>
+
+    <radialGradient id="nebulaGlow" cx="78%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12" />
+      <stop offset="45%" stop-color="#818cf8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#060a13" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="beaconGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.65" />
+    </linearGradient>
+
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="898" height="262" rx="14" />
+    </clipPath>
+
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      }
+      .orbit-cw {
+        animation: spinCW 22s linear infinite;
+      }
+      .orbit-ccw {
+        animation: spinCCW 14s linear infinite;
+      }
+      .sweep {
+        animation: spinCW 18s linear infinite;
+      }
+      .pulse-ring {
+        animation: pulseOut 3.2s ease-out infinite;
+      }
+      .twinkle-a { animation: twinkle 5.4s ease-in-out infinite; }
+      .twinkle-b { animation: twinkle 7.2s ease-in-out 1.4s infinite; }
+      .twinkle-c { animation: twinkle 6.3s ease-in-out 2.8s infinite; }
+      .twinkle-d { animation: twinkle 8.5s ease-in-out 0.7s infinite; }
+
+      @keyframes spinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulseOut {
+        0% { transform: scale(1); opacity: 0.7; }
+        75%, 100% { transform: scale(2.4); opacity: 0; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.92; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Obsidian Viewport -->
+  <rect x="1" y="1" width="898" height="262" rx="14" fill="url(#bgGrad)" />
+  <rect x="1" y="1" width="898" height="262" rx="14" fill="url(#nebulaGlow)" />
+
+  <!-- Subtle Telemetry Coordinate Grid -->
+  <g clip-path="url(#frameClip)" stroke="#64748b" stroke-width="1">
+    <g stroke-opacity="0.07">
+      <line x1="90" y1="0" x2="90" y2="264" />
+      <line x1="180" y1="0" x2="180" y2="264" />
+      <line x1="270" y1="0" x2="270" y2="264" />
+      <line x1="360" y1="0" x2="360" y2="264" />
+      <line x1="450" y1="0" x2="450" y2="264" />
+      <line x1="540" y1="0" x2="540" y2="264" />
+      <line x1="630" y1="0" x2="630" y2="264" />
+      <line x1="720" y1="0" x2="720" y2="264" />
+      <line x1="810" y1="0" x2="810" y2="264" />
+      <line x1="0" y1="66" x2="900" y2="66" />
+      <line x1="0" y1="132" x2="900" y2="132" />
+      <line x1="0" y1="198" x2="900" y2="198" />
+    </g>
+
+    <!-- Top Calibration Ruler Ticks -->
+    <g stroke-opacity="0.28">
+      <line x1="60" y1="12" x2="60" y2="16" />
+      <line x1="120" y1="12" x2="120" y2="16" />
+      <line x1="180" y1="12" x2="180" y2="18" />
+      <line x1="240" y1="12" x2="240" y2="16" />
+      <line x1="300" y1="12" x2="300" y2="16" />
+      <line x1="360" y1="12" x2="360" y2="18" />
+      <line x1="420" y1="12" x2="420" y2="16" />
+      <line x1="480" y1="12" x2="480" y2="16" />
+      <line x1="540" y1="12" x2="540" y2="18" />
+      <line x1="600" y1="12" x2="600" y2="16" />
+      <line x1="660" y1="12" x2="660" y2="16" />
+      <line x1="720" y1="12" x2="720" y2="18" />
+      <line x1="780" y1="12" x2="780" y2="16" />
+      <line x1="840" y1="12" x2="840" y2="16" />
+    </g>
+  </g>
+
+  <!-- Minimal Pinpoint Starfield -->
+  <g fill="#e2e8f0">
+    <circle cx="72" cy="24" r="0.6" opacity="0.35" />
+    <circle cx="154" cy="36" r="0.7" opacity="0.28" />
+    <circle cx="238" cy="22" r="0.8" class="twinkle-a" />
+    <circle cx="332" cy="52" r="0.6" opacity="0.3" />
+    <circle cx="418" cy="28" r="0.9" class="twinkle-d" />
+    <circle cx="496" cy="72" r="0.7" opacity="0.4" />
+    <circle cx="524" cy="212" r="0.8" opacity="0.32" />
+    <circle cx="566" cy="40" r="0.9" class="twinkle-b" />
+    <circle cx="590" cy="188" r="0.7" opacity="0.38" />
+    <circle cx="622" cy="24" r="0.6" opacity="0.45" />
+    <circle cx="642" cy="96" r="0.8" opacity="0.35" />
+    <circle cx="678" cy="46" r="1.0" class="twinkle-c" />
+    <circle cx="754" cy="30" r="0.7" opacity="0.42" />
+    <circle cx="792" cy="64" r="0.9" class="twinkle-a" />
+    <circle cx="842" cy="42" r="0.7" opacity="0.34" />
+    <circle cx="860" cy="108" r="1.1" class="twinkle-b" />
+    <circle cx="848" cy="196" r="0.8" opacity="0.4" />
+    <circle cx="814" cy="232" r="0.9" class="twinkle-d" />
+    <circle cx="614" cy="234" r="0.7" opacity="0.3" />
+    <circle cx="448" cy="236" r="0.6" opacity="0.25" />
+  </g>
+
+  <!-- Corner Optical Reticles -->
+  <g fill="none" stroke="#38bdf8" stroke-width="1.25" stroke-opacity="0.45">
+    <path d="M 16 26 L 16 16 L 26 16" />
+    <path d="M 874 16 L 884 16 L 884 26" />
+    <path d="M 16 238 L 16 248 L 26 248" />
+    <path d="M 874 248 L 884 248 L 884 238" />
+  </g>
+
+  <!-- Right-Side Orbital Telemetry System -->
+  <g transform="translate(712, 130)">
+    <!-- Outer Azimuth Reference Ring -->
+    <circle cx="0" cy="0" r="100" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="2 6" />
+
+    <!-- Cardinal Axis Hairlines -->
+    <line x1="-110" y1="0" x2="-92" y2="0" stroke="#64748b" stroke-opacity="0.45" stroke-width="1" />
+    <line x1="92" y1="0" x2="110" y2="0" stroke="#64748b" stroke-opacity="0.45" stroke-width="1" />
+    <line x1="0" y1="-110" x2="0" y2="-92" stroke="#64748b" stroke-opacity="0.45" stroke-width="1" />
+    <line x1="0" y1="92" x2="0" y2="110" stroke="#64748b" stroke-opacity="0.45" stroke-width="1" />
+
+    <!-- Tilted Keplerian Ellipses -->
+    <ellipse cx="0" cy="0" rx="94" ry="40" transform="rotate(-24)" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1" />
+    <ellipse cx="0" cy="0" rx="68" ry="28" transform="rotate(20)" fill="none" stroke="#818cf8" stroke-opacity="0.28" stroke-width="1" />
+
+    <!-- Circular Orbital Tracks -->
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#475569" stroke-opacity="0.3" stroke-width="1" />
+    <circle cx="0" cy="0" r="44" fill="none" stroke="#64748b" stroke-opacity="0.3" stroke-width="1" />
+
+    <!-- Rotating Telemetry Sweep Arc -->
+    <g class="sweep">
+      <path d="M 0 -78 A 78 78 0 0 1 67.5 -39" fill="none" stroke="url(#sweepGrad)" stroke-width="1.6" stroke-linecap="round" />
+    </g>
+
+    <!-- Orbiting Satellite Node 1 (Outer CW) -->
+    <g class="orbit-cw">
+      <circle cx="78" cy="0" r="5.5" fill="#38bdf8" fill-opacity="0.18" />
+      <circle cx="78" cy="0" r="2.6" fill="#38bdf8" />
+    </g>
+
+    <!-- Orbiting Satellite Node 2 (Inner CCW) -->
+    <g class="orbit-ccw">
+      <circle cx="0" cy="-44" r="2.2" fill="#e2e8f0" />
+    </g>
+
+    <!-- Central Star / Observatory Beacon -->
+    <circle cx="0" cy="0" r="18" fill="url(#beaconGlow)" />
+    <circle cx="0" cy="0" r="7.5" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" />
+    <circle cx="0" cy="0" r="3" fill="#f8fafc" />
+  </g>
+
+  <!-- Right-Side Bottom Orbital Label -->
+  <text x="712" y="246" text-anchor="middle" class="mono" font-size="9" fill="#64748b" letter-spacing="1.6">
+    ORBITAL TELEMETRY · J2000
+  </text>
+
+  <!-- Top-Right Channel Tag -->
+  <text x="866" y="46" text-anchor="end" class="mono" font-size="9.5" fill="#64748b" letter-spacing="1.4">
+    CH // 01
+  </text>
+
+  <!-- Left-Side Telemetry Typography -->
+  <g transform="translate(52, 42)">
+    <circle cx="0" cy="0" r="3.4" fill="#34d399" class="pulse-ring" />
+    <circle cx="0" cy="0" r="3.2" fill="#34d399" />
+    <text x="14" y="3.5" class="mono" font-size="10.5" fill="#94a3b8" letter-spacing="1.5">
+      SYS // ONLINE  ·  34.30° N, 74.47° E
+    </text>
+  </g>
+
+  <text x="48" y="114" class="sans" font-size="44" font-weight="700" fill="#f8fafc" letter-spacing="-0.8">
+    AstroSalik
+  </text>
+  <text x="276" y="112" class="mono" font-size="12.5" fill="#38bdf8" letter-spacing="1.3">
+    // SALIK RIYAZ
+  </text>
+
+  <text x="50" y="146" class="mono" font-size="11" fill="#94a3b8" letter-spacing="1.5">
+    FOUNDER  ·  FULL-STACK BUILDER  ·  ASTRONOMY RESEARCHER
+  </text>
+
+  <text x="50" y="184" class="sans" font-size="15.5" font-weight="400" fill="#cbd5e1">
+    Engineering web systems, STEAM platforms &amp; field science.
+  </text>
+
+  <!-- Bottom Telemetry Metadata Chips -->
+  <g transform="translate(50, 212)">
+    <rect x="0" y="0" width="106" height="22" rx="4" fill="#0d1526" stroke="#1e293b" stroke-width="1" />
+    <text x="53" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8" letter-spacing="1.2">ZOONIGIA</text>
+
+    <rect x="116" y="0" width="136" height="22" rx="4" fill="#0d1526" stroke="#1e293b" stroke-width="1" />
+    <text x="184" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8" letter-spacing="1.2">IASC RESEARCH</text>
+
+    <rect x="262" y="0" width="112" height="22" rx="4" fill="#0d1526" stroke="#1e293b" stroke-width="1" />
+    <text x="318" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8" letter-spacing="1.2">KASHMIR, IN</text>
+  </g>
+
+  <!-- Precision Frame Border -->
+  <rect x="1" y="1" width="898" height="262" rx="14" fill="none" stroke="#243044" stroke-width="1.2" />
+</svg>
