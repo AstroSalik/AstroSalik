@@ -60,10 +60,10 @@
   <!-- Segmented Telemetry Bar -->
   <rect x="28" y="78" width="398" height="10" rx="5" fill="#0f172a" />
   <g clip-path="url(#barClip)">
-    <rect x="28.0" y="78" width="328.6" height="10" fill="#38bdf8" />
-    <rect x="358.1" y="78" width="56.3" height="10" fill="#818cf8" />
-    <rect x="415.9" y="78" width="5.5" height="10" fill="#34d399" />
-    <rect x="422.9" y="78" width="3.1" height="10" fill="#64748b" />
+    <rect x="28.0" y="78" width="327" height="10" fill="#38bdf8" />
+    <rect x="356.5" y="78" width="57.8" height="10" fill="#818cf8" />
+    <rect x="415.8" y="78" width="5.5" height="10" fill="#34d399" />
+    <rect x="422.8" y="78" width="3.1" height="10" fill="#64748b" />
     <rect x="28" y="78" width="90" height="10" fill="url(#shimmerGrad)" class="shimmer" />
   </g>
 
@@ -71,11 +71,11 @@
   <g font-size="11.5" class="sans">
     <circle cx="33" cy="112" r="3.5" fill="#38bdf8" />
     <text x="44" y="116" fill="#cbd5e1">TypeScript</text>
-    <text x="196" y="116" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">83.5%</text>
+    <text x="196" y="116" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">83.2%</text>
 
     <circle cx="242" cy="112" r="3.5" fill="#818cf8" />
     <text x="253" y="116" fill="#cbd5e1">JavaScript</text>
-    <text x="426" y="116" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">14.3%</text>
+    <text x="426" y="116" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">14.7%</text>
 
     <circle cx="33" cy="140" r="3.5" fill="#34d399" />
     <text x="44" y="144" fill="#cbd5e1">PLpgSQL</text>
